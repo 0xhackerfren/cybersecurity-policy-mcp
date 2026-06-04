@@ -1,0 +1,29 @@
+node_modules/
+dist/
+*.js.map
+*.d.ts.map
+*.tsbuildinfo
+
+# Runtime data
+.policy-mcp/
+.policy-mcp-test/
+output/
+
+# IDE
+.cursor/mcp.json
+.vscode/
+
+# Environment
+.env
+.env.*
+
+# Coverage
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db

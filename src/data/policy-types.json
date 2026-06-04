@@ -1,0 +1,206 @@
+[
+  {
+    "id": "acceptable-use",
+    "name": "Acceptable Use Policy",
+    "description": "Defines acceptable and unacceptable use of organizational information systems and assets",
+    "requiredSections": [
+      { "id": "purpose", "title": "Purpose", "description": "Why this policy exists", "required": true },
+      { "id": "scope", "title": "Scope", "description": "Who and what this policy covers", "required": true },
+      { "id": "roles", "title": "Roles and Responsibilities", "description": "Accountable parties", "required": true },
+      { "id": "policy-statements", "title": "Policy Statements", "description": "Core policy rules", "required": true },
+      { "id": "enforcement", "title": "Enforcement", "description": "Consequences for violations", "required": true },
+      { "id": "revision-history", "title": "Revision History", "description": "Change log", "required": true }
+    ],
+    "optionalSections": [
+      { "id": "procedures", "title": "Procedures", "description": "Step-by-step processes", "required": false },
+      { "id": "related-documents", "title": "Related Documents", "description": "Cross-referenced policies", "required": false }
+    ]
+  },
+  {
+    "id": "access-control",
+    "name": "Access Control Policy",
+    "description": "Governs how access to systems and data is granted, reviewed, and revoked",
+    "requiredSections": [
+      { "id": "purpose", "title": "Purpose", "description": "Why this policy exists", "required": true },
+      { "id": "scope", "title": "Scope", "description": "Who and what this policy covers", "required": true },
+      { "id": "roles", "title": "Roles and Responsibilities", "description": "Accountable parties", "required": true },
+      { "id": "policy-statements", "title": "Policy Statements", "description": "Core policy rules", "required": true },
+      { "id": "enforcement", "title": "Enforcement", "description": "Consequences for violations", "required": true },
+      { "id": "revision-history", "title": "Revision History", "description": "Change log", "required": true }
+    ],
+    "optionalSections": [
+      { "id": "procedures", "title": "Procedures", "description": "Access provisioning steps", "required": false },
+      { "id": "related-documents", "title": "Related Documents", "description": "Cross-referenced policies", "required": false }
+    ]
+  },
+  {
+    "id": "authentication",
+    "name": "Authentication Policy",
+    "description": "Defines authentication and password requirements across the organization",
+    "requiredSections": [
+      { "id": "purpose", "title": "Purpose", "description": "Why this policy exists", "required": true },
+      { "id": "scope", "title": "Scope", "description": "Who and what this policy covers", "required": true },
+      { "id": "roles", "title": "Roles and Responsibilities", "description": "Accountable parties", "required": true },
+      { "id": "policy-statements", "title": "Policy Statements", "description": "Core policy rules", "required": true },
+      { "id": "enforcement", "title": "Enforcement", "description": "Consequences for violations", "required": true },
+      { "id": "revision-history", "title": "Revision History", "description": "Change log", "required": true }
+    ],
+    "optionalSections": [
+      { "id": "procedures", "title": "Procedures", "description": "Password reset and MFA enrollment", "required": false },
+      { "id": "related-documents", "title": "Related Documents", "description": "Cross-referenced policies", "required": false }
+    ]
+  },
+  {
+    "id": "business-continuity",
+    "name": "Business Continuity and Disaster Recovery Policy",
+    "description": "Ensures the organization can continue operations during and recover from disruptions",
+    "requiredSections": [
+      { "id": "purpose", "title": "Purpose", "description": "Why this policy exists", "required": true },
+      { "id": "scope", "title": "Scope", "description": "Who and what this policy covers", "required": true },
+      { "id": "roles", "title": "Roles and Responsibilities", "description": "Accountable parties", "required": true },
+      { "id": "policy-statements", "title": "Policy Statements", "description": "Core policy rules", "required": true },
+      { "id": "enforcement", "title": "Enforcement", "description": "Consequences for violations", "required": true },
+      { "id": "revision-history", "title": "Revision History", "description": "Change log", "required": true }
+    ],
+    "optionalSections": [
+      { "id": "procedures", "title": "Procedures", "description": "Recovery and failover steps", "required": false },
+      { "id": "related-documents", "title": "Related Documents", "description": "Cross-referenced policies", "required": false }
+    ]
+  },
+  {
+    "id": "change-management",
+    "name": "Change Management Policy",
+    "description": "Governs how changes to systems and infrastructure are requested, approved, and implemented",
+    "requiredSections": [
+      { "id": "purpose", "title": "Purpose", "description": "Why this policy exists", "required": true },
+      { "id": "scope", "title": "Scope", "description": "Who and what this policy covers", "required": true },
+      { "id": "roles", "title": "Roles and Responsibilities", "description": "Accountable parties", "required": true },
+      { "id": "policy-statements", "title": "Policy Statements", "description": "Core policy rules", "required": true },
+      { "id": "enforcement", "title": "Enforcement", "description": "Consequences for violations", "required": true },
+      { "id": "revision-history", "title": "Revision History", "description": "Change log", "required": true }
+    ],
+    "optionalSections": [
+      { "id": "procedures", "title": "Procedures", "description": "Change request workflow", "required": false },
+      { "id": "related-documents", "title": "Related Documents", "description": "Cross-referenced policies", "required": false }
+    ]
+  },
+  {
+    "id": "data-classification",
+    "name": "Data Classification Policy",
+    "description": "Defines how data is categorized and protected based on sensitivity levels",
+    "requiredSections": [
+      { "id": "purpose", "title": "Purpose", "description": "Why this policy exists", "required": true },
+      { "id": "scope", "title": "Scope", "description": "Who and what this policy covers", "required": true },
+      { "id": "roles", "title": "Roles and Responsibilities", "description": "Accountable parties", "required": true },
+      { "id": "policy-statements", "title": "Policy Statements", "description": "Classification levels and handling", "required": true },
+      { "id": "enforcement", "title": "Enforcement", "description": "Consequences for violations", "required": true },
+      { "id": "revision-history", "title": "Revision History", "description": "Change log", "required": true }
+    ],
+    "optionalSections": [
+      { "id": "procedures", "title": "Procedures", "description": "Labeling and handling steps", "required": false },
+      { "id": "related-documents", "title": "Related Documents", "description": "Cross-referenced policies", "required": false }
+    ]
+  },
+  {
+    "id": "data-retention",
+    "name": "Data Retention and Disposal Policy",
+    "description": "Defines how long data is retained and how it is securely disposed of",
+    "requiredSections": [
+      { "id": "purpose", "title": "Purpose", "description": "Why this policy exists", "required": true },
+      { "id": "scope", "title": "Scope", "description": "Who and what this policy covers", "required": true },
+      { "id": "roles", "title": "Roles and Responsibilities", "description": "Accountable parties", "required": true },
+      { "id": "policy-statements", "title": "Policy Statements", "description": "Retention schedules and disposal methods", "required": true },
+      { "id": "enforcement", "title": "Enforcement", "description": "Consequences for violations", "required": true },
+      { "id": "revision-history", "title": "Revision History", "description": "Change log", "required": true }
+    ],
+    "optionalSections": [
+      { "id": "procedures", "title": "Procedures", "description": "Disposal certification steps", "required": false },
+      { "id": "related-documents", "title": "Related Documents", "description": "Cross-referenced policies", "required": false }
+    ]
+  },
+  {
+    "id": "incident-response",
+    "name": "Incident Response Plan",
+    "description": "Defines how the organization detects, responds to, and recovers from security incidents",
+    "requiredSections": [
+      { "id": "purpose", "title": "Purpose", "description": "Why this policy exists", "required": true },
+      { "id": "scope", "title": "Scope", "description": "Who and what this policy covers", "required": true },
+      { "id": "roles", "title": "Roles and Responsibilities", "description": "CSIRT and escalation", "required": true },
+      { "id": "policy-statements", "title": "Policy Statements", "description": "Incident classification and response phases", "required": true },
+      { "id": "enforcement", "title": "Enforcement", "description": "Consequences for violations", "required": true },
+      { "id": "revision-history", "title": "Revision History", "description": "Change log", "required": true }
+    ],
+    "optionalSections": [
+      { "id": "procedures", "title": "Procedures", "description": "Detailed response playbooks", "required": false },
+      { "id": "related-documents", "title": "Related Documents", "description": "Cross-referenced policies", "required": false }
+    ]
+  },
+  {
+    "id": "information-security",
+    "name": "Information Security Policy",
+    "description": "The overarching policy establishing the organization's commitment to information security",
+    "requiredSections": [
+      { "id": "purpose", "title": "Purpose", "description": "Why this policy exists", "required": true },
+      { "id": "scope", "title": "Scope", "description": "Who and what this policy covers", "required": true },
+      { "id": "roles", "title": "Roles and Responsibilities", "description": "Accountable parties", "required": true },
+      { "id": "policy-statements", "title": "Policy Statements", "description": "Core security commitments", "required": true },
+      { "id": "enforcement", "title": "Enforcement", "description": "Consequences for violations", "required": true },
+      { "id": "revision-history", "title": "Revision History", "description": "Change log", "required": true }
+    ],
+    "optionalSections": [
+      { "id": "procedures", "title": "Procedures", "description": "Policy review process", "required": false },
+      { "id": "related-documents", "title": "Related Documents", "description": "All subordinate policies", "required": false }
+    ]
+  },
+  {
+    "id": "remote-work",
+    "name": "Remote Work and BYOD Policy",
+    "description": "Addresses security requirements for remote work and personal device usage",
+    "requiredSections": [
+      { "id": "purpose", "title": "Purpose", "description": "Why this policy exists", "required": true },
+      { "id": "scope", "title": "Scope", "description": "Who and what this policy covers", "required": true },
+      { "id": "roles", "title": "Roles and Responsibilities", "description": "Accountable parties", "required": true },
+      { "id": "policy-statements", "title": "Policy Statements", "description": "Remote work security rules", "required": true },
+      { "id": "enforcement", "title": "Enforcement", "description": "Consequences for violations", "required": true },
+      { "id": "revision-history", "title": "Revision History", "description": "Change log", "required": true }
+    ],
+    "optionalSections": [
+      { "id": "procedures", "title": "Procedures", "description": "Device enrollment and VPN setup", "required": false },
+      { "id": "related-documents", "title": "Related Documents", "description": "Cross-referenced policies", "required": false }
+    ]
+  },
+  {
+    "id": "vendor-risk",
+    "name": "Third-Party Vendor Risk Management Policy",
+    "description": "Governs security requirements for third-party vendor relationships",
+    "requiredSections": [
+      { "id": "purpose", "title": "Purpose", "description": "Why this policy exists", "required": true },
+      { "id": "scope", "title": "Scope", "description": "Who and what this policy covers", "required": true },
+      { "id": "roles", "title": "Roles and Responsibilities", "description": "Accountable parties", "required": true },
+      { "id": "policy-statements", "title": "Policy Statements", "description": "Vendor assessment and monitoring", "required": true },
+      { "id": "enforcement", "title": "Enforcement", "description": "Consequences for violations", "required": true },
+      { "id": "revision-history", "title": "Revision History", "description": "Change log", "required": true }
+    ],
+    "optionalSections": [
+      { "id": "procedures", "title": "Procedures", "description": "Vendor onboarding workflow", "required": false },
+      { "id": "related-documents", "title": "Related Documents", "description": "Cross-referenced policies", "required": false }
+    ]
+  },
+  {
+    "id": "vulnerability-management",
+    "name": "Vulnerability Management Policy",
+    "description": "Defines how vulnerabilities are identified, assessed, prioritized, and remediated",
+    "requiredSections": [
+      { "id": "purpose", "title": "Purpose", "description": "Why this policy exists", "required": true },
+      { "id": "scope", "title": "Scope", "description": "Who and what this policy covers", "required": true },
+      { "id": "roles", "title": "Roles and Responsibilities", "description": "Accountable parties", "required": true },
+      { "id": "policy-statements", "title": "Policy Statements", "description": "Scanning and remediation SLAs", "required": true },
+      { "id": "enforcement", "title": "Enforcement", "description": "Consequences for violations", "required": true },
+      { "id": "revision-history", "title": "Revision History", "description": "Change log", "required": true }
+    ],
+    "optionalSections": [
+      { "id": "procedures", "title": "Procedures", "description": "Scan and patch workflow", "required": false },
+      { "id": "related-documents", "title": "Related Documents", "description": "Cross-referenced policies", "required": false }
+    ]
+  }
+]

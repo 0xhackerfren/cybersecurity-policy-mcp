@@ -1,0 +1,53 @@
+{
+  "name": "@suzulabs/cybersecurity-policy-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for generating cybersecurity policy documentation with framework alignment, gap analysis, and cross-referencing",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "bin": {
+    "cybersecurity-policy-mcp": "dist/src/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/src/index.js",
+    "prepublishOnly": "npm run build",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "mcp",
+    "cybersecurity",
+    "policy",
+    "nist",
+    "iso27001",
+    "soc2",
+    "compliance",
+    "documentation"
+  ],
+  "author": "SuzuLabs",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SuzuLabs/cybersecurity-policy-mcp.git"
+  },
+  "homepage": "https://github.com/SuzuLabs/cybersecurity-policy-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/SuzuLabs/cybersecurity-policy-mcp/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "typescript": "^6.0.3",
+    "vitest": "^3.2.6"
+  }
+}

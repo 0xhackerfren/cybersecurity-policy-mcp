@@ -1,0 +1,50 @@
+{
+  "acceptable-use": {
+    "references": ["data-classification", "access-control"],
+    "referencedBy": ["information-security", "remote-work"]
+  },
+  "access-control": {
+    "references": ["authentication", "data-classification"],
+    "referencedBy": ["information-security", "acceptable-use", "remote-work", "vendor-risk", "incident-response"]
+  },
+  "authentication": {
+    "references": ["access-control"],
+    "referencedBy": ["information-security", "access-control", "remote-work"]
+  },
+  "business-continuity": {
+    "references": ["incident-response", "data-classification"],
+    "referencedBy": ["information-security", "incident-response"]
+  },
+  "change-management": {
+    "references": ["access-control", "vulnerability-management"],
+    "referencedBy": ["information-security", "incident-response"]
+  },
+  "data-classification": {
+    "references": [],
+    "referencedBy": ["information-security", "acceptable-use", "access-control", "data-retention", "incident-response", "business-continuity", "vendor-risk"]
+  },
+  "data-retention": {
+    "references": ["data-classification"],
+    "referencedBy": ["information-security", "vendor-risk"]
+  },
+  "incident-response": {
+    "references": ["data-classification", "access-control", "business-continuity", "change-management"],
+    "referencedBy": ["information-security", "vulnerability-management", "business-continuity"]
+  },
+  "information-security": {
+    "references": ["acceptable-use", "access-control", "authentication", "business-continuity", "change-management", "data-classification", "data-retention", "incident-response", "remote-work", "vendor-risk", "vulnerability-management"],
+    "referencedBy": []
+  },
+  "remote-work": {
+    "references": ["acceptable-use", "access-control", "authentication"],
+    "referencedBy": ["information-security"]
+  },
+  "vendor-risk": {
+    "references": ["access-control", "data-classification", "data-retention"],
+    "referencedBy": ["information-security"]
+  },
+  "vulnerability-management": {
+    "references": ["incident-response", "change-management"],
+    "referencedBy": ["information-security"]
+  }
+}
